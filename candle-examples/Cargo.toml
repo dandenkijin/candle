@@ -17,6 +17,8 @@ candle-nn = { workspace = true }
 candle-transformers = { workspace = true }
 candle-flash-attn = { workspace = true, optional = true }
 candle-onnx = { workspace = true, optional = true }
+candle-cache = { workspace = true, optional = true }
+
 
 csv = "1.3.0"
 cudarc = { workspace = true, optional = true }
@@ -69,6 +71,7 @@ accelerate = [
     "candle-nn/accelerate",
     "candle-transformers/accelerate",
 ]
+cache = ["candle-cache"]
 cuda = [
     "candle/cuda",
     "candle-nn/cuda",
@@ -161,3 +164,8 @@ required-features = ["symphonia"]
 [[example]]
 name = "bert_single_file_binary"
 required-features = ["buildtime-download"]
+
+[[example]]
+name = "candle-cache"
+required-features = ["cuda", "cache"]
+

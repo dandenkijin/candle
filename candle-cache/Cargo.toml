@@ -1,0 +1,14 @@
+[package]
+name = "candle-cache"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "candle_cache"
+path = "src/lib.rs"
+
+[dependencies]
+candle-core = { path = "../candle-core", features = ["cuda"] }
+candle-transformers = { path = "../candle-transformers" }
+dashmap = "6.1.0"
+lru = "0.16.2"
